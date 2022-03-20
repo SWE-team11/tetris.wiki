@@ -1,4 +1,4 @@
-## brunch
+## branch
 
 issue/{issue-number}
 
